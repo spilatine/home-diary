@@ -1,0 +1,18 @@
+{
+ "id": "./",
+ "name": "糖伴 · 家庭控糖日记",
+ "short_name": "糖伴",
+ "description": "离线记录饮食、血糖、运动和体重，生成家庭周报。",
+ "lang": "zh-CN",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait-primary",
+ "background_color": "#f5f8f5",
+ "theme_color": "#f5f8f5",
+ "icons": [
+  {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+  {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+  {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ]
+}

@@ -1,0 +1,20 @@
+.installHint{display:flex;align-items:center;gap:12px;background:#e2f4ec;color:#15573f;border-radius:16px;padding:14px 16px;margin-top:12px;line-height:1.5}
+.installHint strong{font-size:17px}
+.installHint p{font-size:15px;margin:4px 0 0}
+.installHint button{flex:none;border-radius:12px;color:white;background:#117958;padding:10px;font-size:15px;min-height:44px}
+#offlineStatus{font-size:14px;color:#596f67;font-weight:500;gap:6px;padding:0 7px;white-space:nowrap}
+.pulse{background:#82978e;width:8px;height:8px;border-radius:50%}
+[data-state=ready] .pulse{background:#1ba779;box-shadow:0 0 0 3px #d8f3e8}
+[data-state=ready]#offlineStatus{color:#167455}
+[data-state=failed] .pulse,[data-state=insecure] .pulse{background:#cc7818}
+#checkMessage{background:#fff6de;border-radius:14px;padding:15px 18px;color:#825415}
+#checkMessage[data-state=ready]{background:var(--tint);color:#105c45}
+#checkMessage strong{font-size:20px}
+#checkMessage p{margin-top:6px}
+.pwaSteps{margin:0;padding-left:24px;line-height:1.65}
+.pwaSteps li+li{margin-top:10px}
+@media(min-width:831px) and (max-width:1050px){nav button{min-width:70px;gap:3px}#tools{gap:6px}.bar .brand{gap:6px;font-size:22px}}
+@media(max-width:830px){.bar{padding-top:env(safe-area-inset-top);height:calc(62px + env(safe-area-inset-top))}
+#offlineStatus{font-size:13px;padding:0 4px}}
+@media(max-width:360px){.brand{font-size:19px;gap:4px}.brand svg{width:28px}#offlineStatus{font-size:12px}.mode{padding:0 5px;font-size:13px}#tools{gap:2px}}
+@media(display-mode:standalone){body{-webkit-tap-highlight-color:transparent}}
